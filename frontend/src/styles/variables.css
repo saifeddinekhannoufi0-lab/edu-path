@@ -1,0 +1,135 @@
+/* frontend/src/styles/variables.css */
+/* EduPath Design System v2 — Single dark shell, single green accent */
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #0b0f0d;
+  --bg-surface: #111613;
+  --bg-surface-raised: #171d19;
+  --bg-surface-hover: #1c231e;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-accent: rgba(34, 197, 94, 0.45);
+
+  /* Text */
+  --text-primary: #eef5f0;
+  --text-secondary: #8aad93;
+  --text-muted: #4a7058;
+  --text-on-accent: #05130a;
+
+  /* Brand + semantic (ONE primary accent, used everywhere) */
+  --accent: #22c55e;
+  --accent-hover: #16a34a;
+  --accent-soft: rgba(34, 197, 94, 0.12);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.1);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.1);
+
+  /* Spacing — 4px base grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius scale */
+  --radius-sm: 6px;   /* badges, inputs */
+  --radius-md: 10px;  /* buttons, small cards */
+  --radius-lg: 16px;  /* panels, cards */
+  --radius-xl: 24px;  /* modals */
+
+  /* Type scale */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Legacy aliases (keep for backward compat with any remaining references) */
+  --primary: var(--accent);
+  --secondary: var(--accent);
+  --bg-main: var(--bg-canvas);
+  --text-dark: var(--text-primary);
+  --glass-bg: var(--bg-surface-raised);
+  --glass-border: var(--border-subtle);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --radius: var(--radius-lg);
+}
+
+/* ──────────────────────────────────────────
+   LIGHT THEME  (.theme-light on <html>)
+────────────────────────────────────────── */
+.theme-light {
+  /* Surfaces */
+  --bg-canvas: #f0f5f1;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #f5faf6;
+  --bg-surface-hover: #ebf4ed;
+
+  /* Borders */
+  --border-subtle: rgba(0, 0, 0, 0.07);
+  --border-strong: rgba(0, 0, 0, 0.15);
+  --border-accent: rgba(22, 163, 74, 0.5);
+
+  /* Text */
+  --text-primary: #0d1f12;
+  --text-secondary: #2d6b3a;
+  --text-muted: #7aaa86;
+  --text-on-accent: #ffffff;
+
+  /* Accent unchanged — green brand stays */
+  --accent: #16a34a;
+  --accent-hover: #15803d;
+  --accent-soft: rgba(22, 163, 74, 0.10);
+
+  /* Semantic */
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.08);
+  --warning: #d97706;
+  --warning-soft: rgba(217, 119, 6, 0.08);
+
+  /* Legacy aliases */
+  --primary: var(--accent);
+  --secondary: var(--accent);
+  --bg-main: var(--bg-canvas);
+  --text-dark: var(--text-primary);
+  --glass-bg: var(--bg-surface-raised);
+  --glass-border: var(--border-subtle);
+  --glass-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Default dark class (explicit, matches :root) */
+.theme-dark {
+  --bg-canvas: #0b0f0d;
+  --bg-surface: #111613;
+  --bg-surface-raised: #171d19;
+  --bg-surface-hover: #1c231e;
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-accent: rgba(34, 197, 94, 0.45);
+  --text-primary: #eef5f0;
+  --text-secondary: #8aad93;
+  --text-muted: #4a7058;
+  --text-on-accent: #05130a;
+  --accent: #22c55e;
+  --accent-hover: #16a34a;
+  --accent-soft: rgba(34, 197, 94, 0.12);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.1);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.1);
+}

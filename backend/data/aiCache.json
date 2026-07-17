@@ -1,0 +1,1093 @@
+{
+  "f2933b75-ba01-4334-8e51-da88e8547ba3": {
+    "mindMap": {
+      "titre": "Microsoft SQL Server: Initiation et Gestion",
+      "noeuds": [
+        {
+          "id": "1",
+          "label": "Introduction à SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "7",
+          "label": "Définition et Fonctions SGBD",
+          "parent": "1"
+        },
+        {
+          "id": "8",
+          "label": "T-SQL: Langage de Requêtes",
+          "parent": "1"
+        },
+        {
+          "id": "9",
+          "label": "Architecture Client/Serveur",
+          "parent": "1"
+        },
+        {
+          "id": "2",
+          "label": "Installation et Configuration Initiale",
+          "parent": "0"
+        },
+        {
+          "id": "10",
+          "label": "Exigences Matérielles et Logicielles",
+          "parent": "2"
+        },
+        {
+          "id": "11",
+          "label": "Étapes d'Installation du Serveur SQL",
+          "parent": "2"
+        },
+        {
+          "id": "12",
+          "label": "Installation de SQL Server Management Studio (SSMS)",
+          "parent": "2"
+        },
+        {
+          "id": "13",
+          "label": "Redémarrage et Vérification des Services",
+          "parent": "2"
+        },
+        {
+          "id": "3",
+          "label": "Éditions, Outils et Composantes de SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "14",
+          "label": "Éditions du Serveur SQL (Express, Enterprise, Standard, Developer)",
+          "parent": "3"
+        },
+        {
+          "id": "15",
+          "label": "Outils de Gestion Côté Client (SSMS, Azure Data Studio, Configuration Manager)",
+          "parent": "3"
+        },
+        {
+          "id": "16",
+          "label": "Composantes Autour de SQL Server (Integration, Reporting, Replication, CLR)",
+          "parent": "3"
+        },
+        {
+          "id": "4",
+          "label": "Structuration et Objets des Bases de Données",
+          "parent": "0"
+        },
+        {
+          "id": "17",
+          "label": "Types de Bases de Données (Système et Utilisateur)",
+          "parent": "4"
+        },
+        {
+          "id": "18",
+          "label": "Bases de Données Système (Master, Model, Msdb, Tempdb)",
+          "parent": "4"
+        },
+        {
+          "id": "19",
+          "label": "Bases de Données Utilisateur",
+          "parent": "4"
+        },
+        {
+          "id": "20",
+          "label": "Stockage des BD (.mdf et .ldf)",
+          "parent": "4"
+        },
+        {
+          "id": "21",
+          "label": "Objets Logiques d'une BD (Tables, Vues, Procédures Stockées, Triggers)",
+          "parent": "4"
+        },
+        {
+          "id": "22",
+          "label": "Types de Données SQL Server",
+          "parent": "4"
+        },
+        {
+          "id": "5",
+          "label": "Gestion des Bases de Données via SSMS",
+          "parent": "0"
+        },
+        {
+          "id": "23",
+          "label": "Première Interface et Connexion SSMS",
+          "parent": "5"
+        },
+        {
+          "id": "24",
+          "label": "Explorateur d'Objets: Tâches de Gestion",
+          "parent": "5"
+        },
+        {
+          "id": "25",
+          "label": "Éditeur de Requêtes: T-SQL et Résultats",
+          "parent": "5"
+        },
+        {
+          "id": "26",
+          "label": "Récupération d'une Base de Données (Joindre un .mdf)",
+          "parent": "5"
+        },
+        {
+          "id": "6",
+          "label": "Ateliers Pratiques: Création et Modélisation",
+          "parent": "0"
+        },
+        {
+          "id": "27",
+          "label": "Atelier 1: Création BD Utilisateur et Tables (T-SQL)",
+          "parent": "6"
+        },
+        {
+          "id": "28",
+          "label": "Atelier 2: Authentification et Création BD (SSMS)",
+          "parent": "6"
+        },
+        {
+          "id": "29",
+          "label": "TP: Conception de Modèle de Données avec SSMS",
+          "parent": "6"
+        },
+        {
+          "id": "31",
+          "label": "Création du Modèle Relationnel",
+          "parent": "29"
+        },
+        {
+          "id": "32",
+          "label": "Définition des Clés Primaires et Étrangères",
+          "parent": "29"
+        },
+        {
+          "id": "33",
+          "label": "Création de Diagrammes de Base de Données",
+          "parent": "29"
+        },
+        {
+          "id": "30",
+          "label": "Exercices d'Application",
+          "parent": "6"
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que SQL Server et quel est son rôle principal ?",
+        "reponse": "SQL Server est un Système de Gestion de Base de Données (SGBD) relationnelle commercialisé par Microsoft, utilisé pour gérer, manipuler et stocker des données sous forme structurée.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Expliquez l'utilité du langage T-SQL dans le contexte de SQL Server.",
+        "reponse": "T-SQL (Transact-SQL) est une implémentation évoluée de SQL utilisée pour toutes les opérations exécutables sur une base de données, incluant la lecture, l'administration du serveur, l'ajout, la suppression et la mise à jour d'objets SQL (tables, vues, procédures stockées, déclencheurs, etc.).",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Pour un développeur d'applications individuelles avec un budget limité, quelle édition de SQL Server conseilleriez-vous et pourquoi ?",
+        "reponse": "Je conseillerais l'édition 'Express Edition'. Elle est gratuite, idéale pour l'apprentissage et le développement d'applications de bureau/web et de petites applications serveur, ce qui correspond au besoin du développeur.",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Comparez les rôles des bases de données 'master' et 'model' parmi les BD système de SQL Server.",
+        "reponse": "La base 'master' est essentielle au fonctionnement du serveur, stockant les informations stratégiques comme les comptes utilisateurs et la configuration. La base 'model' sert de modèle ou de 'template' : chaque nouvelle base de données utilisateur est une copie des objets qu'elle contient.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Citez les trois principaux outils de gestion client de SQL Server mentionnés dans le cours.",
+        "reponse": "Les trois principaux outils sont SQL Server Management Studio (SSMS), Azure Data Studio et SQL Server Configuration Manager.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Quelle est la différence fondamentale entre les fichiers .mdf et .ldf d'une base de données SQL Server ?",
+        "reponse": "Le fichier .mdf contient les données utilisateur comme les tables, indexes et triggers. Le fichier .ldf (log data file) contient toutes les insertions, transactions et modifications effectuées sur la base de données, assurant la récupération en cas de problème.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Décrivez les étapes principales pour créer une nouvelle base de données utilisateur via SQL Server Management Studio (SSMS).",
+        "reponse": "Dans l'Explorateur d'objets de SSMS, faites un clic droit sur 'Bases de données', sélectionnez 'Nouvelle base de données', donnez-lui un nom, et spécifiez un propriétaire si nécessaire avant de valider. On peut aussi utiliser la commande CREATE DATABASE.",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Dans quel scénario privilégierait-on l'authentification SQL Server plutôt que l'authentification Windows pour se connecter à une instance SQL Server ?",
+        "reponse": "L'authentification SQL Server est privilégiée lorsque les utilisateurs n'ont pas de comptes Windows dans le domaine du serveur ou si la base de données doit être accessible depuis des applications multiplateformes ou via internet, nécessitant des logins et mots de passe gérés directement par SQL Server.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Évaluez le risque de donner le rôle 'sysadmin' à un utilisateur dans SQL Server.",
+        "reponse": "Attribuer le rôle 'sysadmin' confère à l'utilisateur des privilèges illimités sur l'ensemble du serveur, lui permettant d'effectuer n'importe quelle activité. C'est un risque majeur de sécurité et de stabilité, à éviter absolument sauf pour les administrateurs système les plus fiables et pour des raisons très spécifiques.",
+        "niveauBloom": "Évaluation"
+      },
+      {
+        "question": "Vous avez une base de données sur une clé USB sous forme de fichiers .mdf et .ldf. Comment la rendre utilisable sur un autre ordinateur via SSMS ?",
+        "reponse": "Il faut d'abord copier les fichiers .mdf et .ldf sur l'ordinateur cible. Ensuite, dans SSMS, faire un clic droit sur 'Bases de données', choisir 'Attacher...', puis ajouter le fichier .mdf. La base de données sera alors accessible.",
+        "niveauBloom": "Application"
+      }
+    ],
+    "podcast": [
+      {
+        "speaker": "Sophie",
+        "text": "Bonjour Marc ! Aujourd'hui, on plonge dans le monde fascinant de Microsoft SQL Server, le cœur de nombreuses applications. Prêt à démystifier ce SGBD relationnel ?"
+      },
+      {
+        "speaker": "Marc",
+        "text": "Absolument, Sophie ! J'entends beaucoup parler de SQL Server, mais je me demande toujours comment il s'organise et quels outils sont indispensables pour le maîtriser. C'est un peu intimidant au premier abord."
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Excellente question ! En fait, SQL Server est un système puissant pour stocker et gérer des données. Il repose sur une architecture client/serveur et utilise le T-SQL pour toutes ses requêtes. Et pour l'interagir, SQL Server Management Studio, ou SSMS, est l'outil principal."
+      },
+      {
+        "speaker": "Marc",
+        "text": "SSMS, d'accord. Et la structuration des bases de données, comment ça marche ? J'ai cru comprendre qu'il y avait des bases 'système' et des bases 'utilisateur'."
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Tout à fait ! Les bases système comme 'master' ou 'model' sont vitales pour le fonctionnement interne de SQL Server. Les bases utilisateur, elles, sont celles que nous créons pour nos applications métiers. Chaque base est représentée par deux fichiers essentiels : le .mdf pour les données et le .ldf pour les transactions."
+      },
+      {
+        "speaker": "Marc",
+        "text": "Ah, je vois la distinction ! Et si je veux créer ma propre base de données, comment dois-je m'y prendre ? Via des commandes SQL ou directement avec SSMS ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Les deux sont possibles ! On peut écrire des scripts 'CREATE DATABASE' en T-SQL pour un contrôle précis, ou utiliser l'interface graphique de SSMS, qui est très intuitive. L'important est de bien définir les tables et leurs relations, notamment les clés primaires et étrangères, pour garantir l'intégrité des données."
+      },
+      {
+        "speaker": "Marc",
+        "text": "C'est beaucoup plus clair maintenant ! Ça me donne envie de me lancer dans les ateliers pratiques. Merci Sophie !"
+      }
+    ],
+    "generatedAt": "2026-07-17T07:39:58.644Z"
+  },
+  "7770a480-9cc2-4d00-91a2-345c6bd61624": {
+    "mindMap": {
+      "titre": "Microsoft SQL Server : Langage de Manipulation des Données (LMD)",
+      "noeuds": [
+        {
+          "id": "1",
+          "label": "Introduction au Langage SQL",
+          "parent": "0"
+        },
+        {
+          "id": "1.1",
+          "label": "Définition et rôle (SQL)",
+          "parent": "1"
+        },
+        {
+          "id": "1.2",
+          "label": "Les 4 parties du SQL",
+          "parent": "1"
+        },
+        {
+          "id": "1.2.1",
+          "label": "LDD (Langage de Définition des Données)",
+          "parent": "1.2"
+        },
+        {
+          "id": "1.2.2",
+          "label": "LMD (Langage de Manipulation des Données)",
+          "parent": "1.2"
+        },
+        {
+          "id": "1.2.3",
+          "label": "LCD (Langage de Contrôle des Données)",
+          "parent": "1.2"
+        },
+        {
+          "id": "1.2.4",
+          "label": "LCT (Langage de Contrôle des Transactions)",
+          "parent": "1.2"
+        },
+        {
+          "id": "2",
+          "label": "Propriété IDENTITY d'une colonne",
+          "parent": "0"
+        },
+        {
+          "id": "2.1",
+          "label": "Principe d'auto-incrément",
+          "parent": "2"
+        },
+        {
+          "id": "2.2",
+          "label": "Définition sur clé primaire",
+          "parent": "2"
+        },
+        {
+          "id": "2.3",
+          "label": "Valeur de départ et incrément",
+          "parent": "2"
+        },
+        {
+          "id": "2.4",
+          "label": "Insertion manuelle (SET IDENTITY_INSERT ON/OFF)",
+          "parent": "2"
+        },
+        {
+          "id": "3",
+          "label": "Langage de Manipulation des Données (LMD)",
+          "parent": "0"
+        },
+        {
+          "id": "3.1",
+          "label": "Commandes principales",
+          "parent": "3"
+        },
+        {
+          "id": "3.1.1",
+          "label": "SELECT (Consultation)",
+          "parent": "3.1"
+        },
+        {
+          "id": "3.1.2",
+          "label": "INSERT (Ajout)",
+          "parent": "3.1"
+        },
+        {
+          "id": "3.1.3",
+          "label": "UPDATE (Modification)",
+          "parent": "3.1"
+        },
+        {
+          "id": "3.1.4",
+          "label": "DELETE (Suppression)",
+          "parent": "3.1"
+        },
+        {
+          "id": "3.2",
+          "label": "Syntaxe SELECT",
+          "parent": "3"
+        },
+        {
+          "id": "3.2.1",
+          "label": "FROM (Source)",
+          "parent": "3.2"
+        },
+        {
+          "id": "3.2.2",
+          "label": "WHERE (Conditions de filtrage)",
+          "parent": "3.2"
+        },
+        {
+          "id": "3.2.3",
+          "label": "GROUP BY (Regroupement)",
+          "parent": "3.2"
+        },
+        {
+          "id": "3.2.4",
+          "label": "HAVING (Filtrage de groupes)",
+          "parent": "3.2"
+        },
+        {
+          "id": "3.2.5",
+          "label": "ORDER BY (Tri)",
+          "parent": "3.2"
+        },
+        {
+          "id": "3.3",
+          "label": "Les Jointures SQL",
+          "parent": "3"
+        },
+        {
+          "id": "3.3.1",
+          "label": "Rôle : Lier des tables (clés étrangères/primaires)",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.3.2",
+          "label": "Jointure par Clause WHERE",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.3.3",
+          "label": "Jointure par Clause JOIN (INNER, LEFT, RIGHT, FULL OUTER)",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.3.4",
+          "label": "Avantages de la clause JOIN (Lisibilité, Optimisation)",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.3.5",
+          "label": "Types spécifiques (Natural Join, Cross Join)",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.3.6",
+          "label": "Jointure entre 3 tables ou plus",
+          "parent": "3.3"
+        },
+        {
+          "id": "3.4",
+          "label": "Les Sous-Requêtes (Requêtes imbriquées)",
+          "parent": "3"
+        },
+        {
+          "id": "3.4.1",
+          "label": "Utilité (Information inconnue, alternative aux jointures)",
+          "parent": "3.4"
+        },
+        {
+          "id": "3.4.2",
+          "label": "Règles de syntaxe (Parenthèses, Colonnes de comparaison)",
+          "parent": "3.4"
+        },
+        {
+          "id": "3.4.3",
+          "label": "Opérateurs de comparaison (IN, =, <, >, ANY, ALL)",
+          "parent": "3.4"
+        },
+        {
+          "id": "3.4.4",
+          "label": "Cas d'usage privilégiés (Agrégation, Appartenance, Existence)",
+          "parent": "3.4"
+        },
+        {
+          "id": "4",
+          "label": "Application Pratique (TP)",
+          "parent": "0"
+        },
+        {
+          "id": "4.1",
+          "label": "Manipulation de données (CRUD)",
+          "parent": "4"
+        },
+        {
+          "id": "4.2",
+          "label": "Requêtes de jointure et sous-requêtes",
+          "parent": "4"
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "question": "Quel est le rôle principal du Langage de Manipulation des Données (LMD) en SQL ?",
+        "reponse": "Le LMD est un sous-ensemble du SQL utilisé pour ajouter, consulter, modifier et supprimer des données dans les tables d'une base de données relationnelle.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Expliquez la différence fondamentale entre la clause WHERE utilisée pour lier des tables et la clause JOIN.",
+        "reponse": "La clause WHERE lie les tables en mélangeant les conditions de jointure et de filtrage, ce qui peut nuire à la lisibilité et être délicat pour les jointures externes. La clause JOIN isole explicitement l'association des tables, améliorant la lisibilité, la maintenabilité et offrant de meilleures optimisations d'exécution.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Qu'est-ce que la propriété IDENTITY d'une colonne en SQL Server et à quoi sert-elle ?",
+        "reponse": "La propriété IDENTITY est utilisée pour créer une colonne d'identification avec auto-incrémentation. Elle génère automatiquement des valeurs numériques uniques pour chaque nouvelle ligne insérée, souvent utilisée pour les clés primaires.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Quand devriez-vous utiliser `SET IDENTITY_INSERT nomTable ON` ?",
+        "reponse": "Vous devriez utiliser `SET IDENTITY_INSERT nomTable ON` lorsque vous souhaitez insérer manuellement une valeur spécifique dans une colonne IDENTITY, par exemple lors de l'importation de données existantes.",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Citez et décrivez brièvement deux types de jointures SQL.",
+        "reponse": "1. INNER JOIN : Retourne uniquement les lignes lorsque la condition de jointure est vraie dans les deux tables. 2. LEFT JOIN : Retourne toutes les lignes de la table de gauche et les lignes correspondantes de la table de droite. Si aucune correspondance n'est trouvée, des NULL apparaissent pour les colonnes de la table de droite.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Quel est l'objectif principal d'une sous-requête ?",
+        "reponse": "Une sous-requête permet d'obtenir une information qu'on ne connaît pas directement, en l'utilisant comme valeur ou ensemble de valeurs pour la requête principale, notamment quand les jointures traditionnelles ne sont pas possibles ou pratiques.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Dans une sous-requête, quelle est la règle concernant le nombre de colonnes de la liste de sélection ?",
+        "reponse": "La liste de sélection d'une sous-requête utilisée avec un opérateur de comparaison simple (comme =, <, >) ne peut contenir qu'une seule expression ou qu'un seul nom de colonne.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Vous voulez trouver tous les films qui n'ont aucune catégorie associée. Écrivez une requête SQL en utilisant une jointure appropriée.",
+        "reponse": "sql\nSELECT F.titre\nFROM film F LEFT JOIN categorie C ON F.id_categorie = C.id_categorie\nWHERE C.id_categorie IS NULL;\n",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Expliquez la différence entre les opérateurs `ANY` et `ALL` dans le contexte des sous-requêtes.",
+        "reponse": "`ANY` (ou `SOME`) renvoie VRAI si la comparaison est vraie pour au moins une des valeurs retournées par la sous-requête. `ALL` renvoie VRAI si la comparaison est vraie pour toutes les valeurs retournées par la sous-requête.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Quand privilégier l'utilisation des sous-requêtes par rapport aux jointures ?",
+        "reponse": "Les sous-requêtes sont privilégiées pour un filtrage basé sur une agrégation, une appartenance à une liste de valeurs, une vérification d'existence, ou des comparaisons ligne par ligne (sous-requêtes corrélées), surtout lorsque les jointures ne sont pas adéquates.",
+        "niveauBloom": "Compréhension"
+      }
+    ],
+    "podcast": [
+      {
+        "speaker": "Sophie",
+        "text": "Bonjour Marc ! Aujourd'hui, nous allons plonger au cœur de la manipulation des données avec le Langage de Manipulation des Données, ou LMD, un pilier essentiel de SQL Server."
+      },
+      {
+        "speaker": "Marc",
+        "text": "Le LMD, ça me parle ! C'est pour gérer les données, n'est-ce pas ? Mais comment ça s'articule concrètement avec des concepts comme les jointures ou les sous-requêtes ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Exactement ! Le LMD regroupe les commandes clés comme SELECT pour consulter, INSERT pour ajouter, UPDATE pour modifier et DELETE pour supprimer. Mais ce qui rend le LMD vraiment puissant, c'est sa capacité à interroger des données complexes via les jointures, qui lient les tables entre elles, et les sous-requêtes pour des filtrages plus avancés."
+      },
+      {
+        "speaker": "Marc",
+        "text": "Ah, les jointures ! Je me souviens des 'INNER JOIN' et 'LEFT JOIN'. J'ai parfois du mal à choisir entre l'ancienne syntaxe avec WHERE et la clause JOIN moderne. Y a-t-il une meilleure pratique ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Absolument ! La clause JOIN (INNER, LEFT, RIGHT, FULL OUTER) est largement préférable. Elle sépare clairement la logique d'association des tables des conditions de filtrage, rendant vos requêtes plus lisibles, maintenables et souvent plus optimisées. Fini le mélange déroutant du WHERE !"
+      },
+      {
+        "speaker": "Marc",
+        "text": "C'est un excellent conseil ! Et les sous-requêtes, quand est-ce qu'elles entrent en jeu ? Si les jointures font déjà un bon travail de liaison ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Les sous-requêtes sont utiles quand vous avez besoin d'une information que vous ne connaissez pas directement, par exemple pour comparer une valeur à une moyenne agrégée. Elles complètent les jointures en offrant des possibilités de filtrage basées sur des résultats dynamiques. Pensez-y comme une question que SQL se pose à lui-même avant de répondre à votre requête principale."
+      },
+      {
+        "speaker": "Marc",
+        "text": "Je comprends mieux ! Donc, le LMD est un véritable couteau suisse pour interagir avec nos bases de données, en choisissant les bons outils comme les jointures ou les sous-requêtes selon la complexité de l'information à extraire. Merci beaucoup, Sophie !"
+      }
+    ],
+    "generatedAt": "2026-07-17T07:54:24.348Z"
+  },
+  "e2dbf25b-3909-41be-8757-b1158558ddc4": {
+    "mindMap": {
+      "titre": "Cours SQL Server: Découverte des Outils et Concepts",
+      "noeuds": [
+        {
+          "id": "1",
+          "label": "Architecture Client/Serveur",
+          "parent": "0"
+        },
+        {
+          "id": "1.1",
+          "label": "Rôle du Client (interface)",
+          "parent": "1"
+        },
+        {
+          "id": "1.2",
+          "label": "Rôle du Serveur (gestion des données)",
+          "parent": "1"
+        },
+        {
+          "id": "2",
+          "label": "Éditions SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "2.1",
+          "label": "SQL Server Express",
+          "parent": "2"
+        },
+        {
+          "id": "2.2",
+          "label": "SQL Server Developer",
+          "parent": "2"
+        },
+        {
+          "id": "2.3",
+          "label": "SQL Server Standard",
+          "parent": "2"
+        },
+        {
+          "id": "2.4",
+          "label": "SQL Server Enterprise",
+          "parent": "2"
+        },
+        {
+          "id": "3",
+          "label": "Outils Client SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "3.1",
+          "label": "SQL Server Management Studio (SSMS)",
+          "parent": "3"
+        },
+        {
+          "id": "3.2",
+          "label": "Azure Data Studio",
+          "parent": "3"
+        },
+        {
+          "id": "3.3",
+          "label": "Manager de Configuration",
+          "parent": "3"
+        },
+        {
+          "id": "4",
+          "label": "Installation SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "4.1",
+          "label": "Pré-requis et téléchargement",
+          "parent": "4"
+        },
+        {
+          "id": "4.2",
+          "label": "Processus d'installation du moteur",
+          "parent": "4"
+        },
+        {
+          "id": "4.2.1",
+          "label": "Mode Personnalisé",
+          "parent": "4.2"
+        },
+        {
+          "id": "4.2.2",
+          "label": "Sélection des fonctionnalités (Moteur de BD)",
+          "parent": "4.2"
+        },
+        {
+          "id": "4.2.3",
+          "label": "Configuration de l'instance (MSSQLSERVER)",
+          "parent": "4.2"
+        },
+        {
+          "id": "4.2.4",
+          "label": "Choix du Mode d'Authentification",
+          "parent": "4.2"
+        },
+        {
+          "id": "4.3",
+          "label": "Installation de SSMS",
+          "parent": "4"
+        },
+        {
+          "id": "5",
+          "label": "Bases de Données (BD)",
+          "parent": "0"
+        },
+        {
+          "id": "5.1",
+          "label": "BD Système",
+          "parent": "5"
+        },
+        {
+          "id": "5.1.1",
+          "label": "Master (essentielle, récupérable)",
+          "parent": "5.1"
+        },
+        {
+          "id": "5.1.2",
+          "label": "MSDB (Agent SQL Server, récupérable)",
+          "parent": "5.1"
+        },
+        {
+          "id": "5.1.3",
+          "label": "Model (template pour nouvelles BD, récupérable)",
+          "parent": "5.1"
+        },
+        {
+          "id": "5.1.4",
+          "label": "TempDB (données temporaires, non récupérable)",
+          "parent": "5.1"
+        },
+        {
+          "id": "5.2",
+          "label": "BD Utilisateur",
+          "parent": "5"
+        },
+        {
+          "id": "5.2.1",
+          "label": "Création via SSMS",
+          "parent": "5.2"
+        },
+        {
+          "id": "5.2.2",
+          "label": "Création via Script SQL",
+          "parent": "5.2"
+        },
+        {
+          "id": "5.3",
+          "label": "Fichiers d'une BD",
+          "parent": "5"
+        },
+        {
+          "id": "5.3.1",
+          "label": "Fichier de données primaire (.mdf)",
+          "parent": "5.3"
+        },
+        {
+          "id": "5.3.2",
+          "label": "Fichier journal des transactions (.ldf)",
+          "parent": "5.3"
+        },
+        {
+          "id": "6",
+          "label": "Objets de Base de Données SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "6.1",
+          "label": "Gestion et stockage des données",
+          "parent": "6"
+        },
+        {
+          "id": "6.1.1",
+          "label": "Tables",
+          "parent": "6.1"
+        },
+        {
+          "id": "6.1.2",
+          "label": "Colonnes",
+          "parent": "6.1"
+        },
+        {
+          "id": "6.1.3",
+          "label": "Types de données",
+          "parent": "6.1"
+        },
+        {
+          "id": "6.2",
+          "label": "Accès aux données",
+          "parent": "6"
+        },
+        {
+          "id": "6.2.1",
+          "label": "Vues",
+          "parent": "6.2"
+        },
+        {
+          "id": "6.2.2",
+          "label": "Procédures stockées",
+          "parent": "6.2"
+        },
+        {
+          "id": "6.3",
+          "label": "Gestion de l'intégrité",
+          "parent": "6"
+        },
+        {
+          "id": "6.3.1",
+          "label": "Triggers",
+          "parent": "6.3"
+        },
+        {
+          "id": "6.3.2",
+          "label": "Contraintes d'intégrité",
+          "parent": "6.3"
+        },
+        {
+          "id": "7",
+          "label": "Types de Données SQL Server",
+          "parent": "0"
+        },
+        {
+          "id": "7.1",
+          "label": "Numériques exacts et approximatifs",
+          "parent": "7"
+        },
+        {
+          "id": "7.2",
+          "label": "Chaînes de caractères (Unicode/non-Unicode)",
+          "parent": "7"
+        },
+        {
+          "id": "7.3",
+          "label": "Binaires",
+          "parent": "7"
+        },
+        {
+          "id": "7.4",
+          "label": "Date et Heure",
+          "parent": "7"
+        },
+        {
+          "id": "7.5",
+          "label": "Autres types",
+          "parent": "7"
+        },
+        {
+          "id": "8",
+          "label": "Contraintes d'Intégrité des Tables",
+          "parent": "0"
+        },
+        {
+          "id": "8.1",
+          "label": "Clé Primaire (PRIMARY KEY)",
+          "parent": "8"
+        },
+        {
+          "id": "8.2",
+          "label": "Clé Étrangère (FOREIGN KEY)",
+          "parent": "8"
+        },
+        {
+          "id": "8.3",
+          "label": "Propriété IDENTITY (auto-incrémentation)",
+          "parent": "8"
+        },
+        {
+          "id": "9",
+          "label": "Ateliers Pratiques",
+          "parent": "0"
+        },
+        {
+          "id": "9.1",
+          "label": "Atelier 1 (Requêtes SQL sur schéma)",
+          "parent": "9"
+        },
+        {
+          "id": "9.2",
+          "label": "Atelier 2 (MLD vers Modèle Relationnel)",
+          "parent": "9"
+        },
+        {
+          "id": "10",
+          "label": "Gestion de l'Authentification",
+          "parent": "0"
+        },
+        {
+          "id": "10.1",
+          "label": "Mode d'authentification Windows",
+          "parent": "10"
+        },
+        {
+          "id": "10.2",
+          "label": "Mode d'authentification Mixte (SQL Server et Windows)",
+          "parent": "10"
+        },
+        {
+          "id": "10.3",
+          "label": "Création d'une nouvelle connexion SQL Server",
+          "parent": "10"
+        },
+        {
+          "id": "10.4",
+          "label": "Rôle 'dbcreator' pour créer des BD",
+          "parent": "10"
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "question": "Qu'est-ce que l'architecture Client/Serveur dans le contexte de SQL Server ?",
+        "reponse": "Dans cette architecture, le client est chargé de l'interface utilisateur (exécutée sur plusieurs postes), tandis que le serveur gère les données de manière centralisée, assurant cohérence et performance.",
+        "niveauBloom": "Mémorisation"
+      },
+      {
+        "question": "Quelles sont les quatre éditions principales de SQL Server côté Serveur mentionnées, et quelle est l'utilité de l'édition 'Developer' ?",
+        "reponse": "Les éditions sont Express, Standard, Enterprise et Developer. L'édition Developer est gratuite, inclut toutes les fonctionnalités, et est destinée au développement et aux tests dans des environnements non dédiés à la production.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Quels sont les fichiers fondamentaux qui composent une base de données SQL Server et quel est leur rôle respectif ?",
+        "reponse": "Une BD SQL Server est composée d'un fichier `.mdf` (fichier de données primaire) qui contient les informations de démarrage, les objets et les données utilisateur, et d'un fichier `.ldf` (fichier journal des transactions) qui enregistre les modifications et est crucial pour la restauration.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Expliquez la différence entre les bases de données système 'Master' et 'TempDB' en termes de fonction et de capacité de récupération.",
+        "reponse": "La BD Master est essentielle pour le démarrage de SQL Server, contient la configuration système et de connexion, et peut être récupérée. La BD TempDB stocke des données temporaires, est recréée à chaque redémarrage du serveur, et ne peut pas être sauvegardée ni récupérée.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Donnez un exemple de script SQL pour créer une table nommée `Produits` avec une clé primaire auto-incrémentée pour `ID_Produit` et un champ `Nom_Produit` non nul.",
+        "reponse": "sql\nCREATE TABLE Produits (\n    ID_Produit INT IDENTITY(1,1) PRIMARY KEY,\n    Nom_Produit VARCHAR(50) NOT NULL\n);\n",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Pourquoi est-il important de choisir le mode d'authentification 'SQL Server et Windows Authentication mode' (Mode Mixte) plutôt que 'Windows Authentication' seul dans certains scénarios ?",
+        "reponse": "Le mode Mixte est important si vous avez besoin de plusieurs identifiants pour la même instance du serveur, permettant des connexions depuis des systèmes non-Windows ou avec des utilisateurs SQL Server spécifiques, tandis que le mode Windows se base uniquement sur les privilèges du compte Windows.",
+        "niveauBloom": "Analyse"
+      },
+      {
+        "question": "Lors de la création d'une base de données utilisateur avec un script SQL, comment pouvez-vous personnaliser la taille initiale et la croissance des fichiers de données et de journal ?",
+        "reponse": "En utilisant les clauses `ON (...)` pour le fichier de données primaire (`.mdf`) et `LOG ON (...)` pour le fichier journal (`.ldf`) avec les paramètres `SIZE`, `MAXSIZE`, et `FILEGROWTH` dans la commande `CREATE DATABASE`.",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Quel est le rôle de la base de données système 'Model' et comment influence-t-elle la création de nouvelles bases de données utilisateur ?",
+        "reponse": "La BD Model sert de modèle ou de 'template' pour toute nouvelle base de données créée. La structure de la BD Model est automatiquement copiée et utilisée comme base pour la nouvelle BD utilisateur.",
+        "niveauBloom": "Compréhension"
+      },
+      {
+        "question": "Vous rencontrez une erreur lors de la création d'une base de données utilisateur via un login SQL Server. Quel rôle serveur doit être attribué à cet utilisateur pour résoudre ce problème ?",
+        "reponse": "Le rôle `dbcreator` doit être attribué à l'utilisateur. Les membres de ce rôle ont les droits nécessaires pour créer, modifier, supprimer et restaurer des bases de données.",
+        "niveauBloom": "Application"
+      },
+      {
+        "question": "Analysez l'impact de la commande `SET IDENTITY_INSERT ON` sur une table SQL Server. Quand et pourquoi l'utiliserait-on ?",
+        "reponse": "`SET IDENTITY_INSERT ON` permet d'insérer explicitement des valeurs dans une colonne `IDENTITY` (normalement auto-incrémentée). On l'utilise lors de migrations de données ou de synchronisations pour conserver des IDs existants, puis on la désactive avec `SET IDENTITY_INSERT OFF`.",
+        "niveauBloom": "Analyse"
+      }
+    ],
+    "podcast": [
+      {
+        "speaker": "Sophie",
+        "text": "Bonjour Marc, prêt pour un tour d'horizon des outils et concepts clés de SQL Server ? Aujourd'hui, on plonge dans l'univers pratique de la gestion de bases de données !"
+      },
+      {
+        "speaker": "Marc",
+        "text": "Absolument, Sophie ! Je suis impatient. J'ai vu qu'on parlait d'architecture Client/Serveur, d'éditions et même d'installation. Mais concrètement, pourquoi est-ce si important de comprendre cette distinction Client/Serveur ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Excellente question ! C'est fondamental car ça définit comment tes applications interagissent avec les données. Le client s'occupe de l'interface, et le serveur, c'est le cerveau qui gère toutes les opérations sur les données, assurant cohérence et performance pour plusieurs utilisateurs simultanément."
+      },
+      {
+        "speaker": "Marc",
+        "text": "Je vois. Et à propos des bases de données système, comme Master ou TempDB, sont-elles toutes récupérables en cas de problème ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Non, pas toutes. Par exemple, la base de données Master, qui est vitale pour le démarrage de SQL Server, peut être récupérée. En revanche, TempDB, qui stocke des données temporaires, ne peut pas être sauvegardée car elle est recréée à chaque redémarrage du serveur. Il est crucial de connaître ces différences !"
+      },
+      {
+        "speaker": "Marc",
+        "text": "C'est une distinction importante ! Et pour la création de tables, cette propriété `IDENTITY` qui auto-incrémente, est-ce qu'elle fonctionne avec n'importe quel type de colonne ?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Bonne observation ! Non, pas n'importe quel type. La colonne `IDENTITY` doit impérativement être de type numérique, comme `INT`, `BIGINT`, `SMALLINT`, `TINYINT`, `DECIMAL`, ou `NUMERIC`. C'est une contrainte technique pour garantir la séquence d'auto-incrémentation."
+      },
+      {
+        "speaker": "Marc",
+        "text": "D'accord, c'est clair. Ça me donne une bien meilleure perspective sur la façon de structurer et gérer mes bases de données SQL Server. Merci, Sophie !"
+      }
+    ],
+    "generatedAt": "2026-07-17T08:20:20.507Z",
+    "resume": {
+      "title": "Cours SQL Server : Découverte des outils et gestion des bases de données",
+      "introduction": "Ce cours, assuré par Safaa ACHOUR, est la deuxième partie d'une série dédiée à SQL Server, se concentrant sur la découverte de ses outils essentiels et la gestion des bases de données. Il vise à fournir aux apprenants les connaissances fondamentales pour installer, configurer et interagir avec SQL Server en utilisant SQL Server Management Studio (SSMS). L'objectif est de maîtriser les aspects pratiques de l'administration et du développement de bases de données.",
+      "sections": [
+        {
+          "heading": "Introduction à SQL Server et son Architecture Client/Serveur",
+          "content": "SQL Server fonctionne sur une architecture Client/Serveur, où le client gère l'interface utilisateur et le serveur prend en charge la gestion des données. Plusieurs éditions de SQL Server existent côté serveur, allant de la version Express pour les petites applications à l'Enterprise pour les besoins complexes des grandes organisations. La distinction entre ces rôles et éditions est fondamentale pour comprendre le déploiement et l'administration des systèmes de bases de données.",
+          "keyPoints": [
+            "Architecture Client/Serveur fondamentale pour SQL Server.",
+            "Le client gère l'interface, le serveur la gestion des données.",
+            "Diverses éditions SQL Server adaptées à différents usages."
+          ]
+        },
+        {
+          "heading": "Installation et Configuration des Composants SQL Server",
+          "content": "L'installation de SQL Server Developer Edition est recommandée pour ce cours, offrant toutes les fonctionnalités pour le développement et les tests. Le processus implique de choisir une installation personnalisée, de sélectionner spécifiquement le moteur de base de données, et de définir le mode d'authentification. Ce dernier choix, entre l'authentification Windows et le Mode Mixte, est essentiel pour gérer les accès et la sécurité. La configuration d'une instance par défaut est souvent privilégiée pour simplifier l'accès.",
+          "keyPoints": [
+            "Utilisation de SQL Server Developer Edition pour le cours.",
+            "Processus d'installation personnalisé du moteur de base de données.",
+            "Choix du mode d'authentification (Windows ou Mixte)."
+          ]
+        },
+        {
+          "heading": "Exploration de SQL Server Management Studio (SSMS)",
+          "content": "SSMS est l'outil client principal pour la gestion de SQL Server, permettant de se connecter à une ou plusieurs instances de serveur via son Explorateur d'Objets. Il offre une interface riche pour effectuer diverses tâches administratives et de développement, de l'exécution de requêtes à la gestion des bases de données. L'installation de SSMS est une étape distincte mais complémentaire à celle du moteur SQL Server, et elle est indispensable pour interagir efficacement avec les bases de données.",
+          "keyPoints": [
+            "SSMS est l'interface graphique principale de SQL Server.",
+            "L'Explorateur d'Objets permet la connexion et la gestion de serveurs.",
+            "SSMS s'installe séparément du moteur de base de données."
+          ]
+        },
+        {
+          "heading": "Gestion des Bases de Données Système et Utilisateur",
+          "content": "SQL Server distingue les bases de données système (Master, MSDB, Model, TempDB) des bases de données utilisateur. Les bases système sont vitales pour le fonctionnement interne du serveur, gérant la configuration, les tâches planifiées et servant de modèle pour les nouvelles bases. Les bases utilisateur sont spécifiquement créées pour stocker les données applicatives. Chaque base est composée de fichiers MDF pour les données et LDF pour les journaux de transactions, tous deux essentiels pour l'intégrité et la récupération des informations.",
+          "keyPoints": [
+            "Différenciation bases système (Master, MSDB, Model, TempDB) et utilisateur.",
+            "Les bases système sont critiques pour le fonctionnement du serveur.",
+            "Fichiers MDF (données) et LDF (journaux) constituent les bases."
+          ]
+        },
+        {
+          "heading": "Création et Modélisation Avancée de Bases de Données",
+          "content": "La création de bases de données utilisateur peut se faire via SSMS ou par des scripts SQL, offrant la flexibilité de personnaliser les propriétés des fichiers MDF et LDF. Les bases de données contiennent divers objets comme les tables, les colonnes, les vues et les procédures stockées, chacun utilisant des types de données spécifiques à SQL Server. L'intégrité des données est assurée par l'implémentation de contraintes telles que les clés primaires (PRIMARY KEY) et les clés étrangères (FOREIGN KEY), fondamentales pour maintenir la cohérence relationnelle.",
+          "keyPoints": [
+            "Création de bases de données par SSMS ou scripts SQL.",
+            "Personnalisation des fichiers MDF et LDF lors de la création.",
+            "Utilisation de clés primaires et étrangères pour l'intégrité des données."
+          ]
+        },
+        {
+          "heading": "Fonctionnalités Spécifiques et Ateliers Pratiques",
+          "content": "La propriété IDENTITY permet l'auto-incrémentation des colonnes, généralement pour les clés primaires, facilitant la gestion des identifiants uniques. Le cours inclut des ateliers pratiques pour la création de schémas de bases de données (MLD) dans SSMS et la manipulation des données, complétés par des exercices sur la propriété IDENTITY. La gestion des modes d'authentification et l'attribution des rôles nécessaires (comme `dbcreator`) sont des étapes cruciales pour un contrôle d'accès sécurisé et une administration efficace du serveur SQL.",
+          "keyPoints": [
+            "La propriété IDENTITY gère l'auto-incrémentation des identifiants.",
+            "Les ateliers renforcent la création de MLD et la manipulation de données.",
+            "La gestion des modes d'authentification et des rôles est essentielle."
+          ]
+        }
+      ],
+      "conclusion": "Ce cours a détaillé les étapes d'installation et de configuration de SQL Server, ainsi que l'utilisation de SSMS comme outil central de gestion. Il a couvert les concepts des bases de données système et utilisateur, la création de schémas, l'application des contraintes d'intégrité et les fonctionnalités avancées comme IDENTITY. Les connaissances acquises permettront d'administrer efficacement un serveur SQL, de créer et de maintenir des bases de données robustes, et de préparer les apprenants à des tâches de développement et de modélisation de données.",
+      "slides": [
+        {
+          "title": "Cours SQL Server : Découverte outils et gestion des bases de données",
+          "bullets": [
+            "Partie 2 du cours SQL Server",
+            "Exploration des outils essentiels de SQL Server",
+            "Installation, configuration et interaction avec les bases de données",
+            "Assuré par : Safaa ACHOUR"
+          ],
+          "speakerNote": "Bienvenue à cette deuxième partie du cours SQL Server. Nous allons nous immerger dans le monde pratique de SQL Server, en nous concentrant sur les outils et les méthodes de gestion."
+        },
+        {
+          "title": "Architecture Client/Serveur et Éditions de SQL Server",
+          "bullets": [
+            "Comprendre l'architecture Client/Serveur de SQL Server",
+            "Rôles distincts du Client (interface) et du Serveur (gestion données)",
+            "Présentation des différentes éditions de SQL Server (Express, Developer, Standard, Enterprise)",
+            "Choix de l'édition Developer pour le cours."
+          ],
+          "speakerNote": "Le fonctionnement de SQL Server repose sur un modèle Client/Serveur. Nous verrons comment chaque partie joue un rôle clé et les différentes éditions disponibles, en mettant l'accent sur celle que nous utiliserons."
+        },
+        {
+          "title": "Installation du Moteur SQL Server et de SSMS",
+          "bullets": [
+            "Étapes de téléchargement des éditions gratuites (Developer ou Express)",
+            "Processus d'installation personnalisée de SQL Server",
+            "Sélection des fonctionnalités essentielles (Moteur de base de données)",
+            "Installation de SQL Server Management Studio (SSMS), l'outil client."
+          ],
+          "speakerNote": "Nous détaillerons l'installation de SQL Server et de son outil de gestion phare, SSMS. C'est la fondation sur laquelle nous allons construire toutes nos compétences pratiques."
+        },
+        {
+          "title": "Modes d'Authentification et Connexions",
+          "bullets": [
+            "Choix entre l'authentification Windows et le Mode Mixte",
+            "Configuration du nom d'instance et des répertoires d'installation",
+            "Création et gestion des utilisateurs et rôles pour l'accès au serveur",
+            "Importance du mode Mixte pour des identifiants multiples."
+          ],
+          "speakerNote": "La sécurité est primordiale. Nous explorerons les différents modes d'authentification pour se connecter à SQL Server et comment configurer les accès utilisateurs."
+        },
+        {
+          "title": "Les Bases de Données Système de SQL Server",
+          "bullets": [
+            "Distinction entre Bases de Données Système et Utilisateur",
+            "Fonctions de Master (configuration, démarrage du serveur)",
+            "Rôle de MSDB (Agent SQL Server, alertes et jobs)",
+            "Fonctionnement de Model (template pour nouvelles BD) et TempDB (données temporaires)."
+          ],
+          "speakerNote": "SQL Server gère des bases de données essentielles à son propre fonctionnement. Nous allons comprendre le rôle de chaque base système, de Master à TempDB, pour une administration éclairée."
+        },
+        {
+          "title": "Création et Structure des Bases de Données Utilisateur",
+          "bullets": [
+            "Méthodes de création : via SSMS ou script SQL (`CREATE DATABASE`)",
+            "Structure des fichiers de base de données (.mdf pour les données, .ldf pour les journaux)",
+            "Définition des objets de base de données (tables, vues, procédures stockées)",
+            "Types de données SQL Server et leur utilisation."
+          ],
+          "speakerNote": "Nous apprendrons à créer nos propres bases de données, à structurer leurs fichiers et à définir les différents objets qui les composent, ainsi que les types de données appropriés pour chaque champ."
+        },
+        {
+          "title": "Intégrité des Données et Propriété IDENTITY",
+          "bullets": [
+            "Implémentation des contraintes d'intégrité (Clé Primaire, Clé Étrangère)",
+            "Exemples de création de tables avec PRIMARY KEY et FOREIGN KEY",
+            "Utilisation de la propriété IDENTITY pour l'auto-incrémentation",
+            "Gestion manuelle des valeurs IDENTITY avec `SET IDENTITY_INSERT`."
+          ],
+          "speakerNote": "L'intégrité des données est cruciale. Nous verrons comment les contraintes et la propriété IDENTITY garantissent la qualité et la cohérence de nos informations, essentielles pour toute application."
+        },
+        {
+          "title": "Conclusion & Questions",
+          "bullets": [
+            "Récapitulatif de l'installation et de la configuration de SQL Server",
+            "Maîtrise de SSMS pour l'administration et le développement",
+            "Compréhension de la gestion des bases de données système et utilisateur",
+            "Application des contraintes d'intégrité et des fonctionnalités avancées."
+          ],
+          "speakerNote": "Nous avons parcouru un chemin complet depuis l'installation jusqu'à la modélisation avancée et la gestion des accès. N'hésitez pas à poser vos questions pour clarifier les concepts abordés."
+        }
+      ]
+    },
+    "resumeGeneratedAt": "2026-07-17T08:21:03.445Z"
+  }
+}
